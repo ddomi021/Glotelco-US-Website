@@ -57,7 +57,7 @@ export default function PrivacyPolicyPage() {
           </li>
           <li>
             To contact You: To contact you by email, telephone calls, SMS, or other equivalent forms
-            of electronic communication, such as a mobile application's push notifications regarding
+            of electronic communication, such as a mobile application&apos;s push notifications regarding
             updates or informative communications related to the functionalities, products or
             contracted services, including the security updates, when necessary or reasonable for
             their implementation.
